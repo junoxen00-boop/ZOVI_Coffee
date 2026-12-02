@@ -1,0 +1,1 @@
+import {openEnquiry} from './events.js';export function initProducts(){document.querySelectorAll('[data-product]').forEach(button=>button.addEventListener('click',()=>openEnquiry('Product enquiry',`Hi ZOVI! I would like to know the price and availability of ${button.dataset.product}.`)))}

@@ -1,0 +1,1 @@
+import {initNavigation} from './navigation.js';import {initAnimations} from './animations.js';import {initProducts} from './products.js';import {initEvents} from './events.js';import {initGallery} from './gallery.js';initNavigation();initEvents();initProducts();initGallery();initAnimations();document.querySelector('#year').textContent=new Date().getFullYear();

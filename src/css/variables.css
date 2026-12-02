@@ -1,0 +1,13 @@
+:root {
+  --blue: #003faf;
+  --deep: #032b80;
+  --cream: #f2d6a2;
+  --ivory: #faf8f3;
+  --black: #111111;
+  --white: #fff;
+  --display: "Bricolage Grotesque", Arial, sans-serif;
+  --body: "Manrope", Arial, sans-serif;
+  --accent: "Instrument Serif", Georgia, serif;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --radius: 24px;
+}
